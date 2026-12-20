@@ -1,0 +1,7 @@
+anthropic>=2.23
+faster-whisper>=1.2
+numpy
+pydantic>=2
+pygame-ce>=2.5
+pytest
+sounddevice>=0.5
