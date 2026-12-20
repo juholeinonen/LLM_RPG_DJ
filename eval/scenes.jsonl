@@ -1,0 +1,30 @@
+{"id": "fi-ambush", "before": "calm", "text": "Yhtäkkiä pusikosta syöksyy kolme örkkiä kirveet koholla ja ne käyvät teidän kimppuun.", "accept": ["combat"]}
+{"id": "fi-initiative", "before": "tension", "text": "No niin, heittäkää aloitetta.", "accept": ["combat"]}
+{"id": "fi-chase", "before": "mystery", "text": "Varas lähtee juoksemaan kattoja pitkin ja te ryntäätte sen perään.", "accept": ["combat"]}
+{"id": "fi-guards", "before": "calm", "text": "Te kuulette vartijoiden äänet ihan oven takaa. Jos joku nyt liikahtaa, ne kyllä huomaa teidät.", "accept": ["tension"]}
+{"id": "fi-standoff", "before": "calm", "text": "Kukaan ei sano mitään. Paroni laskee käden hitaasti miekan kahvalle ja tuijottaa sinua.", "accept": ["tension"]}
+{"id": "fi-camp", "before": "tension", "text": "Saatte leirin pystyyn, keitto porisee padassa ja joku alkaa hyräillä vanhaa laulua.", "accept": ["calm"]}
+{"id": "fi-market", "before": "dread", "text": "Seuraavana aamuna tori on täynnä väkeä, leipuri huikkaa huomenta ja aurinko paistaa.", "accept": ["calm"]}
+{"id": "fi-vista", "before": "calm", "text": "Pilvet väistyy ja näette alhaalla laaksossa kaupungin, jonka tornit on veistetty kokonaan kristallista.", "accept": ["wonder"]}
+{"id": "fi-forest", "before": "mystery", "text": "Puut alkaa hehkua sinistä valoa ja tuhannet pienet keijut nousee ilmaan teidän ympärillä.", "accept": ["wonder"]}
+{"id": "fi-desk", "before": "calm", "text": "Pöydällä on kirje, jonka sinetti on murrettu, ja allekirjoituksen kohdalla on sinun oma nimesi.", "accept": ["mystery"]}
+{"id": "fi-symbols", "before": "calm", "text": "Seinään on raaputettu samat merkit kuin sen kadonneen professorin muistikirjassa.", "accept": ["mystery"]}
+{"id": "fi-cellar", "before": "mystery", "text": "Kellarin perällä seisoo sinun äitisi, joka kuoli kymmenen vuotta sitten, ja se hymyilee liian leveästi.", "accept": ["dread"]}
+{"id": "fi-thing", "before": "tension", "text": "Se mikä sieltä vedestä nousee ei lopu. Sitä vaan tulee lisää, ja sen silmät on kaikki auki.", "accept": ["dread"]}
+{"id": "fi-death", "before": "combat", "text": "Hän puristaa sinun kättä vielä kerran, ja sitten ote heltyy. Ympärillä on ihan hiljaista.", "accept": ["sorrow"]}
+{"id": "fi-letter", "before": "calm", "text": "Viimeisellä sivulla lukee, että hän odotti sinua joka ilta, siihen asti kun ei enää jaksanut.", "accept": ["sorrow"]}
+{"id": "fi-dragon-falls", "before": "combat", "text": "Lohikäärme kaatuu maahan niin että koko vuori tärisee, ja hetken päästä muureilta alkaa kuulua hurraahuutoja.", "accept": ["triumph"]}
+{"id": "fi-rescue", "before": "tension", "text": "Portti aukeaa ja kaikki vangit kävelee ulos päivänvaloon. Te teitte sen.", "accept": ["triumph"]}
+{"id": "fi-ask-horror", "before": "calm", "text": "Laita jotain tosi pelottavaa musiikkia.", "accept": ["dread"]}
+{"id": "fi-ask-calm", "before": "combat", "text": "Okei, musiikki voisi nyt rauhoittua.", "accept": ["calm"]}
+{"id": "fi-asr-errors", "before": "calm", "text": "Ykskaks örkit hyökkä teitän kimpuun kirvet kohola.", "accept": ["combat"]}
+{"id": "fi-rules", "before": "combat", "text": "Hetkinen, mikä sun panssariluokka olikaan? Ja lisäätkö sä siihen ketteryyden?", "accept": ["keep"]}
+{"id": "fi-pizza", "before": "dread", "text": "Haluaako joku vielä pizzaa ennen kuin se jäähtyy?", "accept": ["keep"]}
+{"id": "fi-schedule", "before": "mystery", "text": "Käykö teille ensi viikon torstai, vai siirretäänkö sunnuntaille?", "accept": ["keep"]}
+{"id": "fi-past-battle", "before": "calm", "text": "Vanhus siemaisee olutta ja muistelee, miten sata vuotta sitten tällä pellolla taisteltiin.", "accept": ["keep"]}
+{"id": "fi-fight-goes-on", "before": "combat", "text": "Se osuu sinua olkapäähän, kahdeksan pistettä vahinkoa. Sinun vuoro.", "accept": ["keep"]}
+{"id": "fi-still-sneaking", "before": "tension", "text": "Pääsette seuraavan nurkan taakse, mutta askeleet kuuluu edelleen ihan läheltä.", "accept": ["keep"]}
+{"id": "en-ambush", "before": "calm", "text": "Three orcs burst out of the bushes with their axes raised.", "accept": ["combat"]}
+{"id": "en-grave", "before": "combat", "text": "You lower her into the ground, and nobody can find anything to say.", "accept": ["sorrow"]}
+{"id": "en-rules", "before": "tension", "text": "Wait, does that use my bonus action or my reaction?", "accept": ["keep"]}
+{"id": "en-tavern", "before": "tension", "text": "The innkeeper slides you a warm bowl of stew and asks about the road.", "accept": ["calm"]}
